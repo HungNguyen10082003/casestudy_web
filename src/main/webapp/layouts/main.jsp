@@ -26,7 +26,7 @@
 <jsp:include page="/fragments/header.jsp"/>
 
 <section class="main-content">
-  <jsp:include page=\"${page}\"/>
+  <jsp:include page="${page}"/>
 </section>
 
 <jsp:include page="/fragments/footer.jsp"/>

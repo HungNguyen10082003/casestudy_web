@@ -24,7 +24,7 @@
 <body>
 
 <!-- CONTENT -->
-<jsp:include page=\"${page}\" />
+<jsp:include page="${page}" />
 
 </body>
 </html>
